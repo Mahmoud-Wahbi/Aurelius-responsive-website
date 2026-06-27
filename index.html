@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="We are Aurelius a luxury furniture atelier dedicated to creating heirloom-quality pieces that balance form and function."
+    />
+
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./apple-touch-icon.png"
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="icon" type="image/png" href="./favIcon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <meta name="theme-color" content="#4e3e36" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/queries.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script defer src="js/mobile-nav.js"></script>
+    <title>Aurelius &mdash; Create a timeless piece</title>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="main-nav">
+        <a href="#home" class="logo logo-mobile">Aurelius</a>
+        <button
+          class="nav-toggle-btn"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          <span class="nav-toggle-icon"></span>
+        </button>
+        <ul class="main-nav-list">
+          <div class="main-nav-left">
+            <li><a class="main-nav-link" href="#home">Home</a></li>
+            <li><a class="main-nav-link" href="#featured">Featured</a></li>
+            <li><a class="main-nav-link" href="#process">Process</a></li>
+            <li>
+              <a class="main-nav-link" href="#collections">Collections</a>
+            </li>
+          </div>
+          <div class="main-nav-logo">
+            <li>
+              <a href="#home" class="logo"> Aurelius </a>
+            </li>
+          </div>
+          <div class="main-nav-right">
+            <li>
+              <a class="main-nav-link" href="#testimonials">Testimonials</a>
+            </li>
+            <li><a class="main-nav-link" href="#contact">Contact</a></li>
+            <li>
+              <a class="main-nav-link" href="https://www.instagram.com/"
+                >Instagram</a
+              >
+            </li>
+            <li>
+              <a class="main-nav-link" href="mailto:hello@aurelius.com"
+                >Email</a
+              >
+            </li>
+          </div>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section-hero" id="home">
+        <div class="hero">
+          <div
+            class="hero-img-box"
+            role="img"
+            aria-label="comfort luxury bedroom"
+          >
+            <h1 class="heading-primary center-text">
+              Sculptural furniture, handcrafted for a lifetime
+            </h1>
+
+            <p class="hero-description center-text">
+              The pinnacle of residential artistry – each piece tailored to your
+              architecture and aesthetic.
+            </p>
+            <span>
+              <a
+                href="#contact"
+                class="btn --btn-full margin-top-md margin-right-sm"
+                >Create a timeless piece</a
+              >
+
+              <a href="#process" class="btn --btn-outline margin-top-md"
+                >Learn more &darr;</a
+              >
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-featured" id="featured">
+        <div class="container-big section-featured-container">
+          <div class="featured">
+            <h2 class="featured-heading">As featured in</h2>
+            <img
+              class="featured-img"
+              src="img/featured-in/Airbnb.svg"
+              alt="Airbnb logo"
+            />
+
+            <img
+              class="featured-img"
+              src="img/featured-in/BE.svg"
+              alt="Behance logo"
+            />
+            <img
+              class="featured-img"
+              src="img/featured-in/Dribbble.svg"
+              alt="Dribbble logo"
+            />
+
+            <img
+              class="featured-img"
+              src="img/featured-in/Elle Decor.png"
+              alt="Elle Decor logo"
+            />
+
+            <img
+              class="featured-img"
+              src="img/featured-in/Wallpaper.png"
+              alt="Wallpaper logo"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section-how" id="process">
+        <div class="steps-container">
+          <div class="section-heading section-how-heading">
+            <span class="subheading">How it works</span>
+            <h2 class="heading-secondary">
+              Your journey to a curated home in 3 steps
+            </h2>
+          </div>
+
+          <!-- Step 01 -->
+          <div class="step">
+            <div class="step-img-box">
+              <img
+                class="step-img"
+                src="img/how-it-works/how-it-works1.jpg"
+                alt="How it works step 1"
+              />
+            </div>
+
+            <div class="step-text-box step-text-box-1">
+              <p class="step-number">01</p>
+              <span class="subheading">introducing</span>
+
+              <h3 class="heading-tertiary">Consult & conceive</h3>
+              <p class="step-description">
+                Share your vision with our design advisors – dimensions,
+                aesthetic references, or even a mood board. We’ll propose
+                silhouettes and material palettes.
+              </p>
+              <img
+                class="step-text-box-img"
+                src="img/how-it-works/how-it-works1.jpg"
+                alt="How it works step 1"
+              />
+            </div>
+          </div>
+
+          <!-- Step 02 -->
+          <div class="step-reverse">
+            <div class="step-text-box">
+              <p class="step-number">02</p>
+              <span class="subheading">introducing</span>
+              <h3 class="heading-tertiary">Approve the atelier draft</h3>
+              <p class="step-description">
+                Our artisans craft a 3D rendering and a material sample kit. You
+                refine every detail: leg profile, upholstery stitch, edge inlay.
+              </p>
+              <img
+                class="step-text-box-img"
+                src="img/how-it-works/how-it-works2.webp"
+                alt="How it works step 2"
+              />
+            </div>
+
+            <div class="step-img-box">
+              <img
+                class="step-img"
+                src="img/how-it-works/how-it-works2.webp"
+                alt="How it works step 2"
+              />
+            </div>
+          </div>
+
+          <!-- Step 03 -->
+          <div class="step">
+            <div class="step-img-box">
+              <img
+                class="step-img"
+                src="img/how-it-works/how-it-works3.webp"
+                alt="How it works step 3"
+              />
+            </div>
+
+            <div class="step-text-box step-text-box-1">
+              <p class="step-number">03</p>
+              <span class="subheading">introducing</span>
+              <h3 class="heading-tertiary">Receive & relish</h3>
+              <p class="step-description">
+                Within 8–12 weeks, your piece arrives. Our concierge team
+                handles placement, assembly, and styling consultation.
+              </p>
+              <img
+                class="step-text-box-img"
+                src="img/how-it-works/how-it-works3.webp"
+                alt="How it works step 3"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-features" id="collections">
+        <div class="section-heading">
+          <span class="subheading">Aurelius features</span>
+          <h2 class="heading-secondary">The Aurelius Mark</h2>
+        </div>
+        <div class="grid grid--1-col">
+          <div class="feature-box">
+            <figure
+              class="feature-img-1"
+              role="img"
+              aria-label="comfort luxury bedroom"
+            >
+              <h2 class="feature-heading">Sustainably sourced</h2>
+              <p class="feature-text">
+                Every joint is hand‑finished, designed to last generations.
+              </p>
+            </figure>
+          </div>
+
+          <div class="feature-box">
+            <figure
+              class="feature-img-2"
+              role="img"
+              aria-label="comfort luxury bedroom"
+            >
+              <h2 class="feature-heading">Heirloom quality</h2>
+              <p class="feature-text">
+                Only FSC‑certified woods and ethical quarries.
+              </p>
+            </figure>
+          </div>
+
+          <div class="feature-box">
+            <figure
+              class="feature-img-3"
+              role="img"
+              aria-label="comfort luxury bedroom"
+            >
+              <h2 class="feature-heading">Bespoke customization</h2>
+              <p class="feature-text">
+                Choose from 50+ finishes, fabrics, and patinas.
+              </p>
+            </figure>
+          </div>
+
+          <div class="feature-box">
+            <figure
+              class="feature-img-4"
+              role="img"
+              aria-label="comfort luxury bedroom"
+            >
+              <h2 class="feature-heading">White glove delivery</h2>
+              <p class="feature-text">
+                Our team installs your piece, removes packaging, and offers care
+                guidance.
+              </p>
+            </figure>
+          </div>
+        </div>
+
+        <!-- <div class="bespokes">
+          <div class="bespokes-heading">
+            <h2 class="heading-secondary">The Art of Bespoke</h2>
+          </div>
+          <div class="bespokes-content grid grid--2-cols">
+            <div class="bespoke">
+              <span class="subheading-sm">Design Genesis</span>
+              <p class="bespoke-title">Every piece starts by hand</p>
+              <p class="bespoke-discription">
+                Every Aurelius piece begins with a hand-drawn sketch by our
+                in-house designers. You will receive a piece tailored
+                specifically for you.
+              </p>
+            </div>
+
+            <div class="bespoke">
+              <span class="subheading-sm">Artisan Partnership</span>
+              <p class="bespoke-title">Master craft across generations</p>
+              <p class="bespoke-discription">
+                We partner with third-generation woodworkers, metal artisans,
+                and upholsterers who spend up to 120 hours on a single piece.
+              </p>
+            </div>
+
+            <div class="bespoke">
+              <span class="subheading-sm">True Bespoke Process</span>
+              <p class="bespoke-title">No mass-production shortcuts</p>
+              <p class="bespoke-discription">
+                No CNC mass production. Each detail is shaped, refined, and
+                finished through hands-on atelier craftsmanship.
+              </p>
+            </div>
+
+            <div class="bespoke">
+              <span class="subheading-sm">Certified Provenance</span>
+              <p class="bespoke-title">Signed authenticity included</p>
+              <p class="bespoke-discription">
+                You receive a certificate of authenticity with the artisan's
+                signature and a note on the specific wood lot used.
+              </p>
+            </div>
+          </div>
+        </div> -->
+      </section>
+
+      <section class="section-testimonials" id="testimonials">
+        <div class="container-big">
+          <!-- HEADING -->
+          <div class="section-heading testimonials-heading">
+            <span class="subheading">Client stories</span>
+            <h2 class="heading-secondary">
+              Testimonials that fell as tailored as the furniture it self
+            </h2>
+          </div>
+          <div class="testimonials grid grid--2-cols">
+            <div class="testemonials-text-box">
+              <!-- CARDS -->
+              <div class="cards grid grid--1-col">
+                <div class="testimonial-card">
+                  <figure>
+                    <img
+                      class="testimonial-img"
+                      src="img/Customers/Isabella.webp"
+                      alt="Photo of Isabella"
+                    />
+                  </figure>
+                  <div class="testimonial-text">
+                    <blockquote class="client-text">
+                      "The console arrived like a museum piece – perfect
+                      joinery, subtle golden sheen. Worth every cent and every
+                      week of waiting."
+                    </blockquote>
+
+                    <span class="subheading-vsm">Isabella R.</span>
+                    <p class="description">Private client, NYC</p>
+                  </div>
+                </div>
+                <div class="testimonial-card">
+                  <figure>
+                    <img
+                      class="testimonial-img"
+                      src="img/Customers/Marcus.webp"
+                      alt="Photo of Marcus"
+                    />
+                  </figure>
+
+                  <div class="testimonial-text">
+                    <blockquote class="client-text">
+                      "I never thought a chair could feel like an heirloom. The
+                      Ola Lounge is both sculptural and impossibly comfortable.
+                      Aurelius changed how I see furniture."
+                    </blockquote>
+
+                    <span class="subheading-vsm">Marcus T.</span>
+                    <p class="description">Interior collector, London</p>
+                  </div>
+                </div>
+                <div class="testimonial-card">
+                  <figure>
+                    <img
+                      class="testimonial-img"
+                      src="img/Customers/Elena .webp"
+                      alt="Photo of Elena"
+                    />
+                  </figure>
+
+                  <div class="testimonial-text">
+                    <blockquote class="client-text">
+                      "The bespoke process was seamless. They listened to my
+                      weird dimensions and delivered a sideboard that looks
+                      built for the space. Lifelong customer."
+                    </blockquote>
+
+                    <span class="subheading-vsm">Elena V.</span>
+                    <p class="description">luxury designer, Miami</p>
+                  </div>
+                </div>
+                <div class="testimonial-card">
+                  <figure>
+                    <img
+                      class="testimonial-img"
+                      src="img/Customers/David.webp"
+                      alt="Photo of David"
+                    />
+                  </figure>
+
+                  <div class="testimonial-text">
+                    <blockquote class="client-text">
+                      "Sustainable luxury exists. The use of FSC oak and
+                      recycled brass makes me proud to display these pieces. And
+                      the team’s service is impeccable."
+                    </blockquote>
+
+                    <span class="subheading-vsm">David K.</span>
+                    <p class="description">A company CEO, Francisco</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="gallery-container">
+              <figure class="image-container">
+                <img
+                  src="img/luxury-furniture/luxury-furniture1.webp"
+                  class="gallery-img img-tall"
+                  alt="Tall"
+                />
+              </figure>
+
+              <figure class="image-container">
+                <img
+                  src="img/luxury-furniture/luxury-furniture5.webp"
+                  class="gallery-img img-wide"
+                  alt="Wide"
+                />
+              </figure>
+              <figure class="image-container">
+                <img
+                  src="img/luxury-furniture/luxury-furniture2.webp"
+                  class="gallery-img img-top-right"
+                  alt="Top Right"
+                />
+              </figure>
+              <figure class="image-container">
+                <img
+                  src="img/luxury-furniture/luxury-furniture3.webp"
+                  class="gallery-img img-bottom-right"
+                  alt="Bottom Right"
+                />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-cta" id="contact">
+        <div class="cta-container container-big grid grid--2-cols">
+          <div class="cta-text-box">
+            <div class="section-heading cta-heading">
+              <span class="subheading cta-subheading"
+                >Private consultation</span
+              >
+              <h2 class="heading-secondary cta-heading-secondary">
+                Commision a piece shaped for your space.
+              </h2>
+            </div>
+
+            <form
+              id="private-consultation-form"
+              class="cta-text-box-content"
+              name="private-consultation"
+              method="POST"
+              data-netlify="true"
+              netlify
+            >
+              <input
+                type="hidden"
+                name="form-name"
+                value="private-consultation"
+              />
+
+              <p class="cta-description">
+                Share some details with us and our operator will get back to you
+                regarding the interior design, materials, and timeline.
+              </p>
+
+              <div>
+                <label class="subheading-sm cta-subheading-sm" for="full-name"
+                  >Name</label
+                >
+                <input
+                  type="text"
+                  id="full-name"
+                  name="full-name"
+                  placeholder="Your name"
+                  required
+                />
+              </div>
+
+              <div>
+                <label for="email" class="subheading-sm cta-subheading-sm"
+                  >Email</label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Your email"
+                  required
+                />
+              </div>
+
+              <button class="cta-button" type="submit">
+                Request a private consultation
+              </button>
+            </form>
+          </div>
+
+          <div class="cta-img-box">
+            <img
+              class="cta-img"
+              src="img/luxury-furniture/luxury-furniture4.webp"
+              alt="Luxury furniture"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script defer src="js/form-submit.js"></script>
+
+    <footer class="footer">
+      <div class="footer-container container-big">
+        <div class="logo-container">
+          <a href="#home" class="logo logo-footer"> Aurelius </a>
+          <p class="logo-description">
+            Quietly crafted furniture for homes<br />
+            defined by proportion, texture, and <br />
+            restraint.
+          </p>
+        </div>
+
+        <div class="Navigate-col">
+          <span class="subheading-sm subheading-sm-footer">Navigate</span>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="#collections">Collections</a></li>
+            <li><a class="footer-link" href="#process">Process</a></li>
+            <li>
+              <a class="footer-link" href="#testimonials">Testimonials</a>
+            </li>
+            <li><a class="footer-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="Social-col">
+          <span class="subheading-sm subheading-sm-footer">Social</span>
+          <ul class="footer-social">
+            <li>
+              <a class="footer-link" href="https://www.instagram.com/"
+                >Instagram</a
+              >
+            </li>
+            <li>
+              <a class="footer-link" href="https://www.pinterest.com/"
+                >Pinterest</a
+              >
+            </li>
+            <li>
+              <a class="footer-link" href="https://www.linkedin.com/"
+                >LinkedIn</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="Contact-col">
+          <span class="subheading-sm subheading-sm-footer">Contact</span>
+          <ul class="footer-contact">
+            <li>
+              <a class="footer-link" href="mailto:hello@aurelius.com"
+                >hello@aurelius.com</a
+              >
+            </li>
+            <li>
+              <a class="footer-link" href="tel:+12125550198"
+                >+1 (212) 555-0198</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <div class="footer-copyright">
+      <p>
+        &copy; <span id="current-year"></span> Aurelus. All rights reserved.
+      </p>
+      <p>Private commissions by appointment</p>
+    </div>
+    <script defer src="js/current-year.js"></script>
+  </body>
+</html>
